@@ -1,0 +1,14 @@
+C:\Users\183839624\Documents\REVISÃO\bin\Debug\net8.0\REVISÃO.exe
+C:\Users\183839624\Documents\REVISÃO\bin\Debug\net8.0\REVISÃO.deps.json
+C:\Users\183839624\Documents\REVISÃO\bin\Debug\net8.0\REVISÃO.runtimeconfig.json
+C:\Users\183839624\Documents\REVISÃO\bin\Debug\net8.0\REVISÃO.dll
+C:\Users\183839624\Documents\REVISÃO\bin\Debug\net8.0\REVISÃO.pdb
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\REVISÃO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\REVISÃO.AssemblyInfoInputs.cache
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\REVISÃO.AssemblyInfo.cs
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\REVISÃO.csproj.CoreCompileInputs.cache
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\REVISÃO.dll
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\refint\REVISÃO.dll
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\REVISÃO.pdb
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\REVISÃO.genruntimeconfig.cache
+C:\Users\183839624\Documents\REVISÃO\obj\Debug\net8.0\ref\REVISÃO.dll
